@@ -1,0 +1,532 @@
+{
+  "server_time": "2026-12-05T10:42:10+05:00",
+  "demo_speed": 10,
+  "gateway": {
+    "mode": "real",
+    "connected": true,
+    "queue_length": 3,
+    "last_sent_at": "2026-12-05T10:42:05+05:00",
+    "last_received_at": "2026-12-05T10:41:58+05:00"
+  },
+  "alert": {
+    "id": "a1",
+    "level": "F3",
+    "status": "active",
+    "source_place": "Matta",
+    "created_at": "2026-12-05T10:30:00+05:00",
+    "confirmed_by": [
+      "spotter",
+      "sensor"
+    ],
+    "spotter_reports": 1,
+    "sensor_confirmed": true
+  },
+  "places": [
+    {
+      "name": "Matta",
+      "order": 0,
+      "arrival_minutes": 0,
+      "is_source": true
+    },
+    {
+      "name": "Khwazakhela",
+      "order": 1,
+      "arrival_minutes": 20,
+      "is_source": false
+    },
+    {
+      "name": "Fizagat",
+      "order": 2,
+      "arrival_minutes": 35,
+      "is_source": false
+    },
+    {
+      "name": "Mingora Bypass",
+      "order": 3,
+      "arrival_minutes": 48,
+      "is_source": false
+    }
+  ],
+  "clusters": [
+    {
+      "id": "matta",
+      "name": "Matta",
+      "order": 0,
+      "arrival_minutes": 0,
+      "minutes_left": -4.0,
+      "lead": {
+        "name": "Fazal Rahim",
+        "phone": "+923001900XXX"
+      },
+      "counts": {
+        "idle": 0,
+        "alerted": 0,
+        "safe": 4,
+        "help": 1,
+        "silent": 1
+      },
+      "people": [
+        {
+          "name": "Rukhsana",
+          "phone": "+923001001XXX",
+          "role": "spotter",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:11+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Zahid",
+          "phone": "+923001002XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:12+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Taj Muhammad",
+          "phone": "+923001003XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:13+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Hameed Gul",
+          "phone": "+923001004XXX",
+          "role": "resident",
+          "status": "silent",
+          "last_reply_at": null,
+          "retries": 1,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Hameeda",
+          "phone": "+923001005XXX",
+          "role": "resident",
+          "status": "help",
+          "last_reply_at": "2026-12-05T10:35:05+05:00",
+          "retries": 0,
+          "help_count": 3,
+          "assigned_helper": "Bilal"
+        },
+        {
+          "name": "Rahmat Khan",
+          "phone": "+923001006XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:16+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        }
+      ]
+    },
+    {
+      "id": "khwazakhela",
+      "name": "Khwazakhela",
+      "order": 1,
+      "arrival_minutes": 20,
+      "minutes_left": 8.2,
+      "lead": {
+        "name": "Imam Sahib",
+        "phone": "+923001901XXX"
+      },
+      "counts": {
+        "idle": 0,
+        "alerted": 1,
+        "safe": 6,
+        "help": 1,
+        "silent": 2
+      },
+      "people": [
+        {
+          "name": "Imtiaz",
+          "phone": "+923001007XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:17+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Shaista",
+          "phone": "+923001008XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:18+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Shahzeb",
+          "phone": "+923001009XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:19+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Sajjad",
+          "phone": "+923001010XXX",
+          "role": "resident",
+          "status": "help",
+          "last_reply_at": "2026-12-05T10:35:10+05:00",
+          "retries": 0,
+          "help_count": 2,
+          "assigned_helper": null
+        },
+        {
+          "name": "Yousaf",
+          "phone": "+923001011XXX",
+          "role": "resident",
+          "status": "silent",
+          "last_reply_at": null,
+          "retries": 1,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Iftikhar",
+          "phone": "+923001012XXX",
+          "role": "resident",
+          "status": "silent",
+          "last_reply_at": null,
+          "retries": 1,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Gul Rukh",
+          "phone": "+923001013XXX",
+          "role": "tourist",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:23+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Zarmina",
+          "phone": "+923001014XXX",
+          "role": "resident",
+          "status": "alerted",
+          "last_reply_at": null,
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Naseem Bibi",
+          "phone": "+923001015XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:25+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Wali Khan",
+          "phone": "+923001016XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:26+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        }
+      ]
+    },
+    {
+      "id": "fizagat",
+      "name": "Fizagat",
+      "order": 2,
+      "arrival_minutes": 35,
+      "minutes_left": 23.4,
+      "lead": {
+        "name": "Naveed",
+        "phone": "+923001902XXX"
+      },
+      "counts": {
+        "idle": 0,
+        "alerted": 3,
+        "safe": 4,
+        "help": 0,
+        "silent": 1
+      },
+      "people": [
+        {
+          "name": "Bakht Bibi",
+          "phone": "+923001017XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:27+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Sana",
+          "phone": "+923001018XXX",
+          "role": "resident",
+          "status": "alerted",
+          "last_reply_at": null,
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Sher Afzal",
+          "phone": "+923001019XXX",
+          "role": "resident",
+          "status": "alerted",
+          "last_reply_at": null,
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Junaid",
+          "phone": "+923001020XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:30+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Nasreen",
+          "phone": "+923001021XXX",
+          "role": "resident",
+          "status": "silent",
+          "last_reply_at": null,
+          "retries": 1,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Shakeel",
+          "phone": "+923001022XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:32+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Asif Iqbal",
+          "phone": "+923001023XXX",
+          "role": "volunteer",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:33+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Noor Islam",
+          "phone": "+923001024XXX",
+          "role": "resident",
+          "status": "alerted",
+          "last_reply_at": null,
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        }
+      ]
+    },
+    {
+      "id": "mingora-bypass",
+      "name": "Mingora Bypass",
+      "order": 3,
+      "arrival_minutes": 48,
+      "minutes_left": 36.1,
+      "lead": {
+        "name": "Kamran",
+        "phone": "+923001903XXX"
+      },
+      "counts": {
+        "idle": 0,
+        "alerted": 3,
+        "safe": 5,
+        "help": 0,
+        "silent": 0
+      },
+      "people": [
+        {
+          "name": "Kamran",
+          "phone": "+923001025XXX",
+          "role": "resident",
+          "status": "alerted",
+          "last_reply_at": null,
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Fazal Rahim",
+          "phone": "+923001026XXX",
+          "role": "resident",
+          "status": "alerted",
+          "last_reply_at": null,
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Bilal",
+          "phone": "+923001027XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:37+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Palwasha",
+          "phone": "+923001028XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:38+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Naveed",
+          "phone": "+923001029XXX",
+          "role": "resident",
+          "status": "alerted",
+          "last_reply_at": null,
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Akhtar Ali",
+          "phone": "+923001030XXX",
+          "role": "lead",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:40+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Farzana",
+          "phone": "+923001031XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:41+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        },
+        {
+          "name": "Ayesha",
+          "phone": "+923001032XXX",
+          "role": "resident",
+          "status": "safe",
+          "last_reply_at": "2026-12-05T10:33:42+05:00",
+          "retries": 0,
+          "help_count": null,
+          "assigned_helper": null
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "people": 32,
+    "idle": 0,
+    "alerted": 7,
+    "safe": 19,
+    "help": 2,
+    "silent": 4
+  },
+  "log": [
+    {
+      "time": "2026-12-05T10:36:20+05:00",
+      "type": "reply",
+      "text": "Shaista (Fizagat): SAFE"
+    },
+    {
+      "time": "2026-12-05T10:35:52+05:00",
+      "type": "help",
+      "text": "Help request from Zarmina (Khwazakhela), 2 people. Unassigned."
+    },
+    {
+      "time": "2026-12-05T10:35:10+05:00",
+      "type": "escalation",
+      "text": "No reply from Yousaf (Khwazakhela). Neighbours asked to check."
+    },
+    {
+      "time": "2026-12-05T10:34:41+05:00",
+      "type": "reply",
+      "text": "Naseem Bibi (Khwazakhela): SAFE"
+    },
+    {
+      "time": "2026-12-05T10:34:18+05:00",
+      "type": "escalation",
+      "text": "Retry SMS sent to Sajjad (Matta). Attempt 2."
+    },
+    {
+      "time": "2026-12-05T10:33:58+05:00",
+      "type": "help",
+      "text": "Bilal assigned to Gul Rukh (Matta), 3 people."
+    },
+    {
+      "time": "2026-12-05T10:33:12+05:00",
+      "type": "reply",
+      "text": "Ayesha (Khwazakhela): SAFE"
+    },
+    {
+      "time": "2026-12-05T10:32:40+05:00",
+      "type": "sent",
+      "text": "Alert sent to Mingora Bypass, 8 people. ~48 min."
+    },
+    {
+      "time": "2026-12-05T10:32:05+05:00",
+      "type": "sent",
+      "text": "Alert sent to Fizagat, 8 people. ~35 min."
+    },
+    {
+      "time": "2026-12-05T10:31:30+05:00",
+      "type": "sent",
+      "text": "Alert sent to Khwazakhela, 10 people. ~20 min."
+    },
+    {
+      "time": "2026-12-05T10:31:02+05:00",
+      "type": "sent",
+      "text": "Alert sent to Matta, 6 people. Water present."
+    },
+    {
+      "time": "2026-12-05T10:30:44+05:00",
+      "type": "system",
+      "text": "Broadcast released. Level F3, source Matta."
+    },
+    {
+      "time": "2026-12-05T10:30:21+05:00",
+      "type": "received",
+      "text": "Sensor Matta: 312 cm, rise 45 cm/10min. Above danger 310."
+    },
+    {
+      "time": "2026-12-05T10:30:00+05:00",
+      "type": "received",
+      "text": "Spotter SMS from +92300XXXXXXX: F3 MATTA"
+    }
+  ]
+}

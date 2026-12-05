@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+numbers.txt
+last_alert.json
+.DS_Store

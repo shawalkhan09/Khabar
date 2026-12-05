@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khabar — flash flood early warning over SMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap site-head__inner">
+    <div class="mark">
+      <span class="mark__lines" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="mark__word">Khabar</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#how">How it works</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#constraint">The constraint</a>
+      <a class="btn btn--primary" href="/dashboard">Open dashboard</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="label-13">Flash flood early warning &middot; District Swat</p>
+      <h1>Paani se pehle khabar.<span class="second">Warning before the water.</span></h1>
+      <p class="hero__lede">A plain text message reaches any keypad phone with no internet and no app installed. A village twenty minutes downstream finds out before the water does, and answers back to say whether it is safe.</p>
+
+      <div class="facts">
+        <div class="facts__item">
+          <div class="facts__num">204.7M</div>
+          <div class="facts__label">mobile subscribers in Pakistan</div>
+        </div>
+        <div class="facts__item">
+          <div class="facts__num">92%</div>
+          <div class="facts__label">cellular coverage</div>
+        </div>
+        <div class="facts__item">
+          <div class="facts__num">0</div>
+          <div class="facts__label">apps to install</div>
+        </div>
+      </div>
+      <p class="facts__source">Subscriber and coverage figures: PTA, February 2026.</p>
+    </div>
+
+    <div class="gauge">
+      <div class="gauge__stage">
+        <div class="gauge__water" id="water">
+          <span class="gauge__surface"></span>
+          <span class="gauge__ripple"></span>
+        </div>
+
+        <div class="gauge__ruler">
+          <div class="gauge__tick gauge__tick--bot" style="bottom:0%"><span>0</span></div>
+          <div class="gauge__tick" style="bottom:10%"></div>
+          <div class="gauge__tick" style="bottom:20%"><span>80</span></div>
+          <div class="gauge__tick" style="bottom:30%"></div>
+          <div class="gauge__tick" style="bottom:40%"><span>160</span></div>
+          <div class="gauge__tick" style="bottom:50%"></div>
+          <div class="gauge__tick" style="bottom:60%"><span>240</span></div>
+          <div class="gauge__tick" style="bottom:70%"></div>
+          <div class="gauge__tick" style="bottom:80%"><span>320</span></div>
+          <div class="gauge__tick" style="bottom:90%"></div>
+          <div class="gauge__tick gauge__tick--top" style="bottom:100%"><span>400</span></div>
+        </div>
+
+        <div class="gauge__danger"><span>Danger 310 cm</span></div>
+
+        <div class="gauge__read">
+          <div class="gauge__value" id="reading">312</div>
+          <div class="gauge__unit">cm &middot; Matta station</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head"><h2>How it works</h2></div>
+    <div class="steps">
+      <div class="step">
+        <div class="step__n">1</div>
+        <h3>Spotter texts</h3>
+        <p>Someone upstream sees the river rising and sends three characters and a place name: F3 MATTA.</p>
+      </div>
+      <div class="step">
+        <div class="step__n">2</div>
+        <h3>System verifies</h3>
+        <p>Nothing goes out on one message alone. Two spotters must agree, or one spotter plus a river sensor already rising.</p>
+      </div>
+      <div class="step">
+        <div class="step__n">3</div>
+        <h3>Nearest village first</h3>
+        <p>Each cluster gets its own message carrying its own minutes until the water arrives, closest settlement first.</p>
+      </div>
+      <div class="step">
+        <div class="step__n">4</div>
+        <h3>Everyone answers</h3>
+        <p>Reply 1 for safe or 2 for help. Silence triggers a retry, then a neighbour is asked to knock on the door.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sms">
+      <div>
+        <h2>It is just a text message.</h2>
+        <p>One hundred and sixty characters, Roman Urdu, no special characters, no smartphone, no data connection. The same message works on a phone bought twelve years ago, and it arrives whether or not the tower has internet behind it.</p>
+      </div>
+      <div class="bubbles">
+        <div class="bubble">
+          <div class="bubble__label">Incoming from spotter</div>
+          <div class="bubble__body">F3 MATTA</div>
+        </div>
+        <div class="bubble">
+          <div class="bubble__label">Broadcast to Khwazakhela</div>
+          <div class="bubble__body">KHABAR: F3 khatra. Matta mein sailab. Khwazakhela tak ~20 min. Oonchi jagah jayein. Reply 1 (theek) ya 2 (madad).</div>
+        </div>
+        <div class="bubble">
+          <div class="bubble__label">Reply from resident</div>
+          <div class="bubble__body">1</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coverage">
+  <div class="wrap">
+    <div class="section-head"><h2>Coverage</h2></div>
+    <div class="chain">
+      <div class="chain__line"></div>
+      <div class="chain__stops">
+        <div class="chain__stop">
+          <div class="chain__above">
+            <div class="chain__tag">Source</div>
+            <div class="chain__name">Matta</div>
+          </div>
+          <div class="chain__dot"></div>
+          <div class="chain__below">
+            <div class="chain__time">0 min</div>
+            <div class="chain__people">6 people registered</div>
+          </div>
+        </div>
+        <div class="chain__stop">
+          <div class="chain__above">
+            <div class="chain__name">Khwazakhela</div>
+          </div>
+          <div class="chain__dot"></div>
+          <div class="chain__below">
+            <div class="chain__time">20 min</div>
+            <div class="chain__people">10 people registered</div>
+          </div>
+        </div>
+        <div class="chain__stop">
+          <div class="chain__above">
+            <div class="chain__name">Fizagat</div>
+          </div>
+          <div class="chain__dot"></div>
+          <div class="chain__below">
+            <div class="chain__time">35 min</div>
+            <div class="chain__people">8 people registered</div>
+          </div>
+        </div>
+        <div class="chain__stop">
+          <div class="chain__above">
+            <div class="chain__name">Mingora Bypass</div>
+          </div>
+          <div class="chain__dot"></div>
+          <div class="chain__below">
+            <div class="chain__time">48 min</div>
+            <div class="chain__people">8 people registered</div>
+          </div>
+        </div>
+      </div>
+      <p class="chain__note">Arrival times are demo estimates. Real values come from district river data.</p>
+    </div>
+  </div>
+</section>
+
+<section id="constraint">
+  <div class="wrap two-col">
+    <h2>Built for the network we actually have.</h2>
+    <div>
+      <p><b>There is no internet at the village.</b> During the 2022 floods and again in Swat in June 2025, the water moved faster than any system that needed a data connection to work. SMS rides on the signalling channel and gets through when data does not.</p>
+      <p><b>There is no smartphone in most hands.</b> A warning that assumes an app excludes the households most likely to lose everything. Khabar assumes the cheapest phone on the shelf.</p>
+      <p><b>There is no time to install anything.</b> A person registers once by texting a single word. From then on the system knows where they are in the chain and how many minutes they have.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap site-foot__inner">
+    <div>Khabar &middot; Jugaad 2.0 &middot; Team subtle</div>
+    <nav class="site-nav">
+      <a href="#how">How it works</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#constraint">The constraint</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../static/js/landing.js"></script>
+</body>
+</html>

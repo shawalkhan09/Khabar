@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khabar — operator dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body class="dash">
+
+<div class="topbar">
+  <div class="topbar__left">
+    <a class="mark" href="/" style="text-decoration:none">
+      <span class="mark__lines" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="mark__word">Khabar</span>
+    </a>
+    <span class="topbar__div"></span>
+    <span class="muted">Operator dashboard</span>
+  </div>
+  <div class="topbar__right">
+    <span id="gw"><span class="dot"></span>Gateway: &mdash;</span>
+    <span id="queue">Queue 0</span>
+    <span id="speed">Speed &times;1</span>
+    <span class="num" id="clock">&mdash;</span>
+    <span class="chip" id="mockchip" hidden>Mock data</span>
+  </div>
+</div>
+
+<div class="band" id="band">
+  <div class="badge" id="badge" hidden>F3</div>
+  <div class="band__text">
+    <div class="band__title" id="bandTitle">Loading&hellip;</div>
+    <div class="band__sub" id="bandSub"></div>
+  </div>
+  <div class="band__actions" id="actions">
+    <button class="btn" data-act="trigger">Trigger F3 Matta</button>
+    <button class="btn" data-act="force">Force broadcast</button>
+    <button class="btn" data-act="sim">Simulate reply</button>
+    <button class="btn" data-act="end">End alert</button>
+    <button class="btn" data-act="reset">Reset</button>
+  </div>
+</div>
+
+<div class="simpanel" id="simpanel" hidden>
+  <label for="simPhone">Phone</label>
+  <input id="simPhone" type="text" value="+923000000000" size="18">
+  <label for="simText">Message</label>
+  <input id="simText" type="text" value="1" size="24">
+  <button class="btn btn--primary" id="simSend">Send</button>
+  <button class="btn" id="simClose">Close</button>
+</div>
+
+<div class="totals" id="totals"></div>
+
+<div class="main">
+  <div class="clusters" id="clusters"></div>
+  <div class="divider"></div>
+  <div class="log">
+    <div class="log__head">Event log</div>
+    <div class="log__list" id="log"></div>
+  </div>
+</div>
+
+<script src="../static/js/dashboard.js"></script>
+</body>
+</html>
